@@ -8,7 +8,7 @@ require (
 	github.com/bogdanfinn/tls-client v1.14.0
 	github.com/cbeuw/connutil v1.0.1
 	github.com/google/uuid v1.6.0
-	github.com/pion/dtls/v3 v3.1.4
+	github.com/pion/dtls/v3 v3.1.13
 	github.com/pion/logging v0.2.4
 	github.com/pion/transport/v4 v4.0.2
 	github.com/pion/turn/v5 v5.0.2
@@ -17,7 +17,10 @@ require (
 	golang.zx2c4.com/wireguard v0.0.0-20260522210424-ecfc5a8d5446
 )
 
-require golang.org/x/sys v0.48.0 // indirect
+require (
+	github.com/pion/transport/v5 v5.0.0 // indirect
+	golang.org/x/sys v0.48.0 // indirect
+)
 
 require (
 	github.com/andybalholm/brotli v1.2.0 // indirect
